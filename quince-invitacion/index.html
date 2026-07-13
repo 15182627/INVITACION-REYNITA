@@ -49,14 +49,12 @@
     <div class="hero-frame">
       <div class="slider" id="photo-slider">
         <div class="slide active" style="--i:0">
-          <img src="assets/photos/foto2.jpeg" alt="Foto Jhoselin 1">
+          <img src="assets/photos/foto5.jpeg" alt="Foto Jhoselin 1">
         </div>
         <div class="slide" style="--i:1">
-          <img src="assets/photos/foto3.jpeg" alt="Foto Jhoselin 2">
+          <img src="assets/photos/foto6.jpeg" alt="Foto Jhoselin 2">
         </div>
-        <div class="slide" style="--i:1">
-          <img src="assets/photos/foto4.jpeg" alt="Foto Jhoselin 2">
-        </div>
+    
       </div>
       <div class="slider-dots">
         <span class="dot active" data-slide="0"></span>
@@ -162,54 +160,57 @@
     </div>
   </section>
 
-  <!-- GALERÍA DE INVITADOS -->
-  <section class="upload-section">
-    <h3 class="section-title">Comparte tus fotos de la fiesta</h3>
-    <p class="upload-copy">
-      Guarda un recuerdo de esta noche: sube aquí tus mejores fotos y quedarán guardadas
-      para Jhoselin.
-    </p>
+  <!-- CONFIRMACIÓN DE ASISTENCIA -->
+  <section class="rsvp">
 
-    <form id="upload-form" class="upload-form">
-      <label class="field">
-        <span>Tu nombre</span>
-        <input type="text" id="guest-name" placeholder="¿Quién eres?" required>
-      </label>
-      <label class="field file-field" id="file-field">
-        <span>Fotos</span>
-        <input type="file" id="guest-photos" accept="image/*" multiple required>
-        <span class="file-hint" id="file-hint">Toca para elegir una o varias fotos</span>
-      </label>
-      <button type="submit" class="btn-primary" id="upload-btn">Subir fotos</button>
-      <p class="upload-status" id="upload-status" role="status"></p>
-    </form>
-  </section>
+      <div class="flores flor1">🌸</div>
+      <div class="flores flor2">🦋</div>
 
-  <!-- ACCESO SOLO QUINCEAÑERA -->
-  <section class="admin-section">
-    <button class="admin-toggle" id="admin-toggle">Acceso para la quinceañera</button>
-    <div class="admin-panel hidden" id="admin-panel">
-      <p class="admin-copy">Ingresa la clave para ver y descargar todas las fotos subidas por tus invitados.</p>
-      <form id="admin-form" class="admin-form">
-        <input type="password" id="admin-pass" placeholder="Clave de acceso" required>
-        <button type="submit" class="btn-secondary">Entrar</button>
-      </form>
-      <p class="admin-status" id="admin-status"></p>
+      <span class="detalle">CONFIRMACIÓN DE ASISTENCIA</span>
 
-      <div class="gallery-view hidden" id="gallery-view">
-        <div class="gallery-header">
-          <h4>Fotos de tus invitados</h4>
-          <button class="btn-secondary small" id="download-all-btn">Descargar todo</button>
-        </div>
-        <div class="gallery-grid" id="gallery-grid"></div>
+      <h2>Será un honor compartir este momento contigo</h2>
+
+      <p>
+          Tu presencia hará que esta noche sea aún más especial.
+          Si podrás acompañarme en la celebración de mis XV años,
+          confirma tu asistencia.
+      </p>
+
+      <a class="btn-rsvp"
+      href="https://wa.me/59163881865?text=🌸%20¡Hola%20Joselin!%20Con%20mucho%20cariño%20confirmo%20mi%20asistencia%20a%20la%20celebración%20de%20tus%20XV%20años.%20Será%20un%20placer%20acompañarte%20en%20este%20día%20tan%20especial.%20💖"
+      target="_blank">
+
+          <span>❤</span>
+          Confirmar asistencia
+
+      </a>
+
+      <div class="firma">
+
+          Con cariño<br>
+
+          <strong>Joselin Reyna</strong>
+
       </div>
-    </div>
-  </section>
 
-  <footer class="footer">
-    <p>Con cariño, Jhoselin Reyna · XV Años</p>
-  </footer>
-</main>
+  </section>
+  <!-- GALERÍA DE INVITADOS -->
+  <div class="qr-section">
+      <h3 class="qr-title">COMPARTE TUS FOTOS DE LA FIESTA</h3>
+      <p class="qr-subtitle">
+          ¡Queremos recordar cada momento! Escanea el código QR con tu celular 
+          para subir tus fotos directamente al álbum compartido de Jhoselin.
+      </p>
+      
+      <div class="qr-container">
+          <img src="assets/photos/qr-fotos.jpg" alt="Código QR para compartir fotos" class="qr-image">
+      </div>
+  </div>
+
+    <footer class="footer">
+      <p>Con cariño, Jhoselin Reyna · XV Años</p>
+    </footer>
+  </main>
 
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/dist/umd/supabase.js"></script>
 <script src="js/config.js"></script>
