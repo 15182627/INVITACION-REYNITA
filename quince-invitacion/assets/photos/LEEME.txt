@@ -1,0 +1,16 @@
+Coloca aquí 3 fotos de Jhoselin con estos nombres exactos:
+
+  foto1.jpg
+  foto2.jpg
+  foto3.jpg
+
+Luego abre index.html y reemplaza, dentro de cada <div class="slide">,
+el bloque:
+
+  <div class="slide-placeholder">...</div>
+
+por:
+
+  <img src="assets/photos/foto1.jpg" alt="Jhoselin">
+
+(cambiando el número de archivo en cada una de las 3 slides).
